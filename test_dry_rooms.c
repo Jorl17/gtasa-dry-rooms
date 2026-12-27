@@ -43,6 +43,7 @@ int main(int argc, char **argv) {
     go(797, -502);
     check(test_count == 1210, "eight places at the end");
     check(is_dry(797, -502, 18) && is_dry(800, -492, 18), "the house in Dillimore, both wings");
+    go(650, -530); /* only the eight closest rooms are in the list, so the player goes there */
     check(is_dry(667, -499, 16.4f) && is_dry(625, -571, 18), "the barber and the police nearby at the same time");
     check(!is_dry(780, -520, 18) && !is_dry(720, -540, 17), "the garden and the street stay wet");
     for (int i = 0; i < 500; i++) go(797 + (float)i, -502);
