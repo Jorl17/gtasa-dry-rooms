@@ -7,9 +7,9 @@ An add-on for GTA San Andreas. It is part of [my custom GTA San Andreas mod set]
 ## What you need
 
 - GTA San Andreas **1.0 US** (`gta_sa.exe`). Other versions have other addresses, and Steam and Rockstar copies must be downgraded first.
-- [Mod Loader](https://github.com/thelink2012/modloader) and an ASI loader.
-- SA Proper Shaders 12-26 by Junior_Djjr and Jéssica Natália ([Patreon](https://www.patreon.com/djjr)).
-- Open San Andreas (OSA) 1.0.8.2, the build of 22 December 2026, or another mod with `[Indoor.Name]` sections.
+- [Mod Loader](https://github.com/thelink2012/modloader) and an [ASI loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader).
+- [SA Proper Shaders](https://www.patreon.com/djjr) 12-26 by Junior_Djjr and Jéssica Natália.
+- [Open San Andreas (OSA)](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html) 1.0.8.2, the build of 22 December 2026, or another mod with `[Indoor.Name]` sections.
 
 ## Install
 
